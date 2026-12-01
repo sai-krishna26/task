@@ -1,29 +1,36 @@
-//4.fibonacci
+//4.fibonacci series= numbers should be a sum of two previous numbers
+//Q: print first n terms of the fibonacci series
+//if n=5 we have to print the 5 number from start of the series
 
 class Fibonacci
 {
 	public static void main(String[] args)
 	{
-		int n=10;
-		int a=0;
-		int b=1;
-		int c=0;
-		System.out.print("series:- ");
-		System.out.print(a+" "+b+" ");
-		for(int i=2;i<n;i++)
+		int n=0;
+		long a=0;
+		long b=1;
+		if(n==0)
 		{
-			c=a+b;
-			System.out.print(c+" ");
-			a=b;
-			b=c;
+			System.out.println("series for input "+n+":- ");
 		}
-		System.out.println();
-		System.out.print("index:-  ");
-		for(int i=0;i<n;i++)
+		else if(n==1)
 		{
-			System.out.print(i+" ");
+			System.out.print("series for input "+n+":-0 ");
 		}
-		
+		else
+		{
+			System.out.print("series for input "+n+":- ");
+			System.out.print(a+" "+b+" ");
+			for(int i=2;i<n;i++)
+			{
+				long c=a+b;
+				System.out.print(c+" ");
+				
+				a=b;
+				b=c;
+			}
+		}
 	}
 	
 }
+
