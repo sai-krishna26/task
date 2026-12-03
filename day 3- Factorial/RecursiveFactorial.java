@@ -14,7 +14,7 @@ class RecursiveFactorial
 	
 	public static void main(String[] args)
 	{
-		long result=fact(5);
+		long result=fact(4);
 		System.out.println(result);
 	}
 	

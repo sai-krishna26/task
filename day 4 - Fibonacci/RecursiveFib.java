@@ -17,7 +17,7 @@ class RecursiveFib
 	
 	public static void main(String[] args)
 	{
-		int n=2;
+		int n=5;
 		for(int i=0;i<n;i++)
 			System.out.print(fibo(i)+" ");
 	}

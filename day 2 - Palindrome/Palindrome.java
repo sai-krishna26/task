@@ -4,7 +4,7 @@ class Palindrome
 {
 	// public static void main(String[] args)
 	// {
-		// String word="ABCD";
+		// String word="ABBA";
 		// StringBuffer rev=new StringBuffer();
 		
 		// for(int i=word.length()-1;i>=0;i--)
@@ -26,10 +26,9 @@ class Palindrome
 	// }
 	
 	
-	
 	public static void main(String[] value)
 	{
-		String word="";
+		String word="ABa";
 		// if(word.length()==0)
 		// {
 			// System.out.println("its a palindrome");
@@ -45,19 +44,19 @@ class Palindrome
 		// {
 			for(int i=0,j=word.length()-1;i<j;i++,j--)
 			{
+				if(word.charAt(i)!= word.charAt(j))
 				{
-					if(word.charAt(i)!= word.charAt(j))
-					{
-						System.out.println("its not a palindrome");
-						return;
-					}
+					System.out.println("its not a palindrome");
+					return;
 				}
 			}
 			System.out.println("its a palindrome");
 			
-		//}
+		// }
 	}
+	
+	
+	
+
 }
-
-
 
