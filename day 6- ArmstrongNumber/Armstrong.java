@@ -1,6 +1,7 @@
 //6.Armstrong Number
 //153= 1^3+5^3+3^3  == 1^(count of digits in number==3)+5^3+3^3
 //1+125+27==153
+
 import java.util.Scanner;
 
 class Armstrong{
@@ -15,32 +16,33 @@ class Armstrong{
 		int count=0;
 		if(number>=0)
 		{
-			// long temp=number;
-			// do
-			// {
-				// count++;
-				// temp=temp/10;
-			// }
-			// 	while(temp!=0)
-			// System.out.println("count: "+count);		
-			
-			if(number>0)
+			long temp=number;
+			do
 			{
-				count=String.valueOf(number).length();
-				//String str=""+number;
-				//String str=Long.toString(number);
+				count++;
+				temp=temp/10;
 			}
-			System.out.println("count: "+count);
+			while(temp!=0);
+			System.out.println("count: "+count);		
+			
+			// if(number>=0)
+			// {
+				// count=String.valueOf(number).length();
+				//String str=""+number; 
+				//String str=Long.toString(number);
+			// }
+			//System.out.println("count: "+count);
 			
 			while(number>0)
 			{
 				long digit=number%10;
-				total+=Math.pow(digit,count);
-				//total+=myPow(digit,count);
-				number=number/10;
+				//total+=Math.pow(digit,count);  
+				total+=myPow(digit,count);
+				number=number/10; 
 			}
 			
 			System.out.println("total:"+total);
+			
 			if(number1==total)
 			{
 				System.out.println("its a Armstrong");
