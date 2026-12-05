@@ -6,12 +6,11 @@ class CharacterFrequency
 	public static void main(String[] args)
 	{
 		
-	String str="progpamming";
+	String str="banana";
 	
 	HashMap<Character, Integer> hash=new HashMap<>();
-	for(int i=0;i<str.length();i++)
+	for(int i=0;i<str.length();i++) 
 	{
-		
 		hash.put(str.charAt(i),hash.getOrDefault(str.charAt(i),0)+1);
 	}
 	for(Map.Entry<Character, Integer> entry:hash.entrySet())
