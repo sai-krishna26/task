@@ -5,7 +5,7 @@ class AnagramCheck
 	public static void main(String[] args)
 	{
 		String str1="aabb";
-		String str2="abab";
+		String str2="baba";
 		
 		if(str1.length()!=str2.length())
 		{
@@ -18,10 +18,7 @@ class AnagramCheck
 			{
 				Character c1=str1.charAt(i);
 				
-				
 				map1.put(c1,map1.getOrDefault(c1,0)+1);
-				
-			
 			}
 				
 			HashMap<Character,Integer>map2=new HashMap<>();

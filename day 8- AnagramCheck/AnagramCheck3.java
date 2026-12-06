@@ -16,7 +16,7 @@ class AnagramCheck3
 		{
 			for(int j=i+1;j<=a1.length-1;j++)
 			{
-				if(a1[i]>a1[j])
+				if(a1[i]>a1[j])   
 				{
 					char temp= a1[i];
 					a1[i]=a1[j];
@@ -42,7 +42,9 @@ class AnagramCheck3
 	
 	public static void main(String[] args)
 	{
-		boolean result=anagramCheck("listen","silent");
+		System.out.println("true=anagram"+"\n"+"false=not anagram"+"\n\n"+"the result of anagramCheck is:");
+		
+		boolean result=anagramCheck("abcd","dcba");
 		System.out.println(result);
 	}
 }

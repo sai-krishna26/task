@@ -4,8 +4,8 @@ class AnagramCheck2
 {
 	public static void main(String[] args)
 	{
-		String str1="";
-		String str2="";
+		String str1="qqrr";
+		String str2="qrqr";
 		
 		if(str1.length()!=str2.length())
 		{
@@ -18,9 +18,8 @@ class AnagramCheck2
 			Character c1=str1.charAt(i);
 			Character c2=str2.charAt(i);
 			
-			map.put(c1,map.getOrDefault(c1,0)+1);
+			map.put(c1,map.getOrDefault(c1,0)+1);  	
 			map.put(c2,map.getOrDefault(c2,0)-1);				
-		
 		}
 		
 		for(int count:map.values())
